@@ -1,4 +1,4 @@
-package se.iths.madeleine.my_database.model;
+package se.iths.madeleine.laboration3del1.model;
 
 import java.time.LocalDate;
 

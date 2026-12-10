@@ -1,8 +1,8 @@
-package se.iths.madeleine.my_database;
+package se.iths.madeleine.laboration3del1;
 
 import se.iths.madeleine.dbconnection.DatabaseManager;
-import se.iths.madeleine.my_database.exception.DataAccessException;
-import se.iths.madeleine.my_database.model.Person;
+import se.iths.madeleine.laboration3del1.exception.DataAccessException;
+import se.iths.madeleine.laboration3del1.model.Person;
 
 import java.sql.*;
 import java.time.DateTimeException;
